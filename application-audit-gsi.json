@@ -1,0 +1,18 @@
+[
+  {
+    "IndexName": "ResourceAuditIndex",
+    "KeySchema": [
+      {
+        "AttributeName": "resourceId",
+        "KeyType": "HASH"
+      },
+      {
+        "AttributeName": "timestampEventId",
+        "KeyType": "RANGE"
+      }
+    ],
+    "Projection": {
+      "ProjectionType": "ALL"
+    }
+  }
+]

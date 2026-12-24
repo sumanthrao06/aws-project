@@ -1,0 +1,33 @@
+{
+  "buildings": [],
+  "rooms": [],
+  "sensors": [
+    {
+      "buildingId": "BLD-01",
+      "sensorId": "SNS-2048",
+      "roomId": "Room-204",
+      "type": "co2",
+      "unit": "ppm",
+      "status": "Online",
+      "lastSeen": "2026-12-23T12:30:00.000Z"
+    }
+  ],
+  "readings": [
+    {
+      "sensorId": "SNS-2048",
+      "buildingId": "BLD-01",
+      "eventId": "EVT-TEST-001",
+      "value": 612.0,
+      "unit": "ppm",
+      "type": "co2",
+      "roomId": "Room-204",
+      "sourceType": "AUTOMATED",
+      "timestamp": "2026-12-23T12:00:00.000Z",
+      "timestampEventId": "2026-12-23T12:00:00.000Z#EVT-TEST-001",
+      "verificationStatus": "NOT_REQUIRED"
+    }
+  ],
+  "alerts": [],
+  "scorecards": [],
+  "audit_logs": []
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "IndexName": "FloorRoomsIndex",
+    "KeySchema": [
+      {
+        "AttributeName": "floorId",
+        "KeyType": "HASH"
+      },
+      {
+        "AttributeName": "roomId",
+        "KeyType": "RANGE"
+      }
+    ],
+    "Projection": {
+      "ProjectionType": "ALL"
+    }
+  }
+]

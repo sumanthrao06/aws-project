@@ -1,0 +1,364 @@
+{
+  "buildings": [
+    {
+      "campusId": "CAMPUS-01",
+      "buildingId": "BLD-01",
+      "name": "Academic Block",
+      "floors": 2,
+      "status": "Active",
+      "demoData": true
+    },
+    {
+      "campusId": "CAMPUS-01",
+      "buildingId": "BLD-02",
+      "name": "Administration Block",
+      "floors": 1,
+      "status": "Active",
+      "demoData": true
+    },
+    {
+      "campusId": "CAMPUS-01",
+      "buildingId": "BLD-03",
+      "name": "Library Block",
+      "floors": 1,
+      "status": "Active",
+      "demoData": true
+    },
+    {
+      "campusId": "CAMPUS-01",
+      "buildingId": "BLD-04",
+      "name": "Laboratory Block",
+      "floors": 1,
+      "status": "Active",
+      "demoData": true
+    }
+  ],
+  "rooms": [
+    {
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-101",
+      "floorId": "FL-01",
+      "name": "Lecture Hall 101",
+      "capacity": 60
+    },
+    {
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-102",
+      "floorId": "FL-01",
+      "name": "Lecture Hall 102",
+      "capacity": 60
+    },
+    {
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-103",
+      "floorId": "FL-01",
+      "name": "Seminar Room 103",
+      "capacity": 40
+    },
+    {
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-201",
+      "floorId": "FL-02",
+      "name": "Smart Lab 201",
+      "capacity": 50
+    },
+    {
+      "buildingId": "BLD-02",
+      "roomId": "ROOM-202",
+      "floorId": "FL-01",
+      "name": "Finance Office",
+      "capacity": 20
+    },
+    {
+      "buildingId": "BLD-03",
+      "roomId": "ROOM-301",
+      "floorId": "FL-01",
+      "name": "Reading Hall A",
+      "capacity": 120
+    },
+    {
+      "buildingId": "BLD-03",
+      "roomId": "ROOM-302",
+      "floorId": "FL-01",
+      "name": "Digital Archive",
+      "capacity": 45
+    },
+    {
+      "buildingId": "BLD-04",
+      "roomId": "ROOM-401",
+      "floorId": "FL-01",
+      "name": "Electronics Bay",
+      "capacity": 36
+    },
+    {
+      "buildingId": "BLD-02",
+      "roomId": "ROOM-201",
+      "floorId": "FL-01",
+      "name": "Registrar Wing",
+      "capacity": 25
+    }
+  ],
+  "sensors": [
+    {
+      "buildingId": "BLD-01",
+      "sensorId": "SNS-2048",
+      "roomId": "Room-204",
+      "type": "co2",
+      "unit": "ppm",
+      "status": "Online",
+      "lastSeen": "2026-12-23T12:30:00.000Z"
+    },
+    {
+      "buildingId": "BLD-01",
+      "sensorId": "SNS-101-TMP",
+      "roomId": "ROOM-101",
+      "type": "temperature",
+      "unit": "C",
+      "status": "Online",
+      "lastSeen": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "buildingId": "BLD-01",
+      "sensorId": "SNS-101-PWR",
+      "roomId": "ROOM-101",
+      "type": "electricity",
+      "unit": "kWh",
+      "status": "Online",
+      "lastSeen": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "buildingId": "BLD-01",
+      "sensorId": "SNS-201-OCC",
+      "roomId": "ROOM-201",
+      "type": "occupancy",
+      "unit": "people",
+      "status": "Online",
+      "lastSeen": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "buildingId": "BLD-02",
+      "sensorId": "SNS-201-HUM",
+      "roomId": "ROOM-201",
+      "type": "humidity",
+      "unit": "%",
+      "status": "Online",
+      "lastSeen": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "buildingId": "BLD-03",
+      "sensorId": "SNS-301-AIR",
+      "roomId": "ROOM-301",
+      "type": "air_quality",
+      "unit": "AQI",
+      "status": "Online",
+      "lastSeen": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "buildingId": "BLD-04",
+      "sensorId": "SNS-401-H2O",
+      "roomId": "ROOM-401",
+      "type": "water_consumption",
+      "unit": "L",
+      "status": "Offline",
+      "lastSeen": "2026-12-23T08:00:00.000Z"
+    }
+  ],
+  "readings": [
+    {
+      "sensorId": "SNS-2048",
+      "buildingId": "BLD-01",
+      "eventId": "EVT-TEST-001",
+      "value": 612.0,
+      "unit": "ppm",
+      "type": "co2",
+      "roomId": "Room-204",
+      "sourceType": "AUTOMATED",
+      "timestamp": "2026-12-23T12:00:00.000Z",
+      "timestampEventId": "2026-12-23T12:00:00.000Z#EVT-TEST-001",
+      "verificationStatus": "NOT_REQUIRED"
+    },
+    {
+      "sensorId": "SNS-101-TMP",
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-101",
+      "eventId": "EVT-SEED-001",
+      "type": "temperature",
+      "value": 24.6,
+      "unit": "C",
+      "sourceType": "AUTOMATED",
+      "verificationStatus": "NOT_REQUIRED",
+      "timestamp": "2026-12-23T13:00:00.000Z",
+      "timestampEventId": "2026-12-23T13:00:00.000Z#EVT-SEED-001"
+    },
+    {
+      "sensorId": "SNS-101-PWR",
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-101",
+      "eventId": "EVT-SEED-002",
+      "type": "electricity",
+      "value": 148.2,
+      "unit": "kWh",
+      "sourceType": "AUTOMATED",
+      "verificationStatus": "NOT_REQUIRED",
+      "timestamp": "2026-12-23T13:00:00.000Z",
+      "timestampEventId": "2026-12-23T13:00:00.000Z#EVT-SEED-002"
+    },
+    {
+      "sensorId": "SNS-201-OCC",
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-201",
+      "eventId": "EVT-SEED-003",
+      "type": "occupancy",
+      "value": 42,
+      "unit": "people",
+      "sourceType": "AUTOMATED",
+      "verificationStatus": "NOT_REQUIRED",
+      "timestamp": "2026-12-23T13:00:00.000Z",
+      "timestampEventId": "2026-12-23T13:00:00.000Z#EVT-SEED-003"
+    },
+    {
+      "sensorId": "SNS-201-HUM",
+      "buildingId": "BLD-02",
+      "roomId": "ROOM-201",
+      "eventId": "EVT-SEED-004",
+      "type": "humidity",
+      "value": 51.0,
+      "unit": "%",
+      "sourceType": "AUTOMATED",
+      "verificationStatus": "NOT_REQUIRED",
+      "timestamp": "2026-12-23T13:00:00.000Z",
+      "timestampEventId": "2026-12-23T13:00:00.000Z#EVT-SEED-004"
+    },
+    {
+      "sensorId": "SNS-301-AIR",
+      "buildingId": "BLD-03",
+      "roomId": "ROOM-301",
+      "eventId": "EVT-SEED-005",
+      "type": "air_quality",
+      "value": 64,
+      "unit": "AQI",
+      "sourceType": "AUTOMATED",
+      "verificationStatus": "NOT_REQUIRED",
+      "timestamp": "2026-12-23T13:00:00.000Z",
+      "timestampEventId": "2026-12-23T13:00:00.000Z#EVT-SEED-005"
+    },
+    {
+      "sensorId": "SNS-101-TMP",
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-101",
+      "eventId": "EVT-MAN-001",
+      "value": 26.4,
+      "unit": "C",
+      "type": "temperature",
+      "sourceType": "MANUAL_UPLOAD",
+      "source": "manual_upload",
+      "isVerified": false,
+      "dataQuality": "unverified",
+      "label": "Manually Uploaded",
+      "uploadFileName": "manual_sample.csv",
+      "timestamp": "2026-12-23T14:00:00.000Z",
+      "timestampEventId": "2026-12-23T14:00:00.000Z#EVT-MAN-001",
+      "verificationStatus": "NOT_REQUIRED"
+    },
+    {
+      "sensorId": "SNS-101-TMP",
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-101",
+      "eventId": "EVT-MAN-101",
+      "value": 26.8,
+      "unit": "C",
+      "type": "temperature",
+      "sourceType": "MANUAL_UPLOAD",
+      "source": "manual_upload",
+      "isVerified": false,
+      "dataQuality": "unverified",
+      "label": "Manually Uploaded",
+      "uploadFileName": "manual_sample.csv",
+      "timestamp": "2026-12-23T14:30:00.000Z",
+      "timestampEventId": "2026-12-23T14:30:00.000Z#EVT-MAN-101",
+      "verificationStatus": "NOT_REQUIRED"
+    },
+    {
+      "sensorId": "SNS-101-TMP",
+      "buildingId": "BLD-01",
+      "roomId": "ROOM-101",
+      "eventId": "EVT-MAN-201",
+      "value": 27.1,
+      "unit": "C",
+      "type": "temperature",
+      "sourceType": "MANUAL_UPLOAD",
+      "source": "manual_upload",
+      "isVerified": false,
+      "dataQuality": "unverified",
+      "verificationStatus": "UNVERIFIED",
+      "label": "Manually Uploaded",
+      "uploadFileName": "manual_demo.csv",
+      "timestamp": "2026-12-23T15:00:00.000Z",
+      "timestampEventId": "2026-12-23T15:00:00.000Z#EVT-MAN-201"
+    }
+  ],
+  "alerts": [
+    {
+      "campusId": "CAMPUS-01",
+      "buildingId": "BLD-04",
+      "sensorId": "SNS-401-H2O",
+      "alertId": "ALT-SEED-001",
+      "alertType": "SENSOR_OFFLINE",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "message": "Water sensor SNS-401-H2O offline since 08:00 UTC (demo data)",
+      "detectedAt": "2026-12-23T08:15:00.000Z",
+      "detectedAtAlertId": "2026-12-23T08:15:00.000Z#ALT-SEED-001"
+    }
+  ],
+  "scorecards": [
+    {
+      "buildingId": "BLD-01",
+      "periodTypePeriodStart": "DAILY#2026-12-23",
+      "efficiencyScore": 86,
+      "electricityKwh": 148.2,
+      "sensorAvailabilityPct": 100.0,
+      "demoData": true
+    },
+    {
+      "buildingId": "BLD-02",
+      "periodTypePeriodStart": "DAILY#2026-12-23",
+      "efficiencyScore": 91,
+      "electricityKwh": 74.0,
+      "sensorAvailabilityPct": 100.0,
+      "demoData": true
+    },
+    {
+      "buildingId": "BLD-03",
+      "periodTypePeriodStart": "DAILY#2026-12-23",
+      "efficiencyScore": 89,
+      "electricityKwh": 62.5,
+      "sensorAvailabilityPct": 100.0,
+      "demoData": true
+    },
+    {
+      "buildingId": "BLD-04",
+      "periodTypePeriodStart": "DAILY#2026-12-23",
+      "efficiencyScore": 78,
+      "electricityKwh": 118.4,
+      "sensorAvailabilityPct": 0.0,
+      "demoData": true
+    }
+  ],
+  "audit_logs": [
+    {
+      "actorId": "ADMIN-LOCAL",
+      "eventId": "AUD-MAN-982709CF",
+      "timestamp": "2026-12-23T14:30:31.350Z",
+      "action": "MANUAL_TELEMETRY_CSV_UPLOAD",
+      "resourceId": "manual_demo.csv",
+      "details": {
+        "acceptedCount": 1,
+        "rejectedCount": 2,
+        "source": "manual_upload",
+        "dataQuality": "unverified"
+      },
+      "timestampEventId": "2026-12-23T14:30:31.350Z#AUD-MAN-982709CF"
+    }
+  ]
+}

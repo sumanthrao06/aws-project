@@ -1,0 +1,18 @@
+[
+  {
+    "IndexName": "BuildingTelemetryIndex",
+    "KeySchema": [
+      {
+        "AttributeName": "buildingId",
+        "KeyType": "HASH"
+      },
+      {
+        "AttributeName": "timestampEventId",
+        "KeyType": "RANGE"
+      }
+    ],
+    "Projection": {
+      "ProjectionType": "ALL"
+    }
+  }
+]

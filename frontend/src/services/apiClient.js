@@ -1,0 +1,25 @@
+import axios from 'axios'
+
+export const apiClient = axios.create({
+  baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api/v1',
+  timeout: 15000,
+  headers: { 'Content-Type': 'application/json' },
+})
+
+apiClient.interceptors.request.use((config) => {
+  const token = localStorage.getItem('campusToken')
+  if (token) config.headers.Authorization = `Bearer ${token}`
+  return config
+})
+
+apiClient.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    const message = error.response?.data?.detail || error.response?.data?.message || error.message || 'Request failed'
+    return Promise.reject(Object.assign(new Error(message), { status: error.response?.status, data: error.response?.data }))
+  },
+)
+
+export const get = async (url, config) => (await apiClient.get(url, config)).data
+export const post = async (url, body, config) => (await apiClient.post(url, body, config)).data
+export const patch = async (url, body, config) => (await apiClient.patch(url, body, config)).data

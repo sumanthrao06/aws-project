@@ -1,0 +1,18 @@
+[
+  {
+    "IndexName": "AlertStatusIndex",
+    "KeySchema": [
+      {
+        "AttributeName": "status",
+        "KeyType": "HASH"
+      },
+      {
+        "AttributeName": "detectedAtAlertId",
+        "KeyType": "RANGE"
+      }
+    ],
+    "Projection": {
+      "ProjectionType": "ALL"
+    }
+  }
+]

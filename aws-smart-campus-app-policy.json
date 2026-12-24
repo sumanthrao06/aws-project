@@ -1,0 +1,45 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "SmartCampusDynamoDBAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:Query"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/CampusBuildings",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/CampusRooms",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/CampusRooms/index/FloorRoomsIndex",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/CampusSensors",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/CampusSensors/index/RoomSensorsIndex",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/TelemetryReadings",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/TelemetryReadings/index/BuildingTelemetryIndex",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/CampusAlerts",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/CampusAlerts/index/AlertStatusIndex",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/FacilityScorecards",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/ApplicationAuditLogs",
+        "arn:aws:dynamodb:ap-south-1:334156771413:table/ApplicationAuditLogs/index/ResourceAuditIndex"
+      ]
+    },
+    {
+      "Sid": "SmartCampusSQSAccess",
+      "Effect": "Allow",
+      "Action": [
+        "sqs:SendMessage"
+      ],
+      "Resource": "arn:aws:sqs:ap-south-1:334156771413:SmartCampusTelemetryQueue"
+    },
+    {
+      "Sid": "SmartCampusSNSAccess",
+      "Effect": "Allow",
+      "Action": [
+        "sns:Publish"
+      ],
+      "Resource": "arn:aws:sns:ap-south-1:334156771413:SmartCampusAlertsTopic"
+    }
+  ]
+}

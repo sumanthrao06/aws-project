@@ -1,0 +1,18 @@
+[
+  {
+    "IndexName": "RoomSensorsIndex",
+    "KeySchema": [
+      {
+        "AttributeName": "roomId",
+        "KeyType": "HASH"
+      },
+      {
+        "AttributeName": "sensorId",
+        "KeyType": "RANGE"
+      }
+    ],
+    "Projection": {
+      "ProjectionType": "ALL"
+    }
+  }
+]

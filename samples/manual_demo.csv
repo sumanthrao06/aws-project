@@ -1,0 +1,4 @@
+﻿sensorId,buildingId,roomId,timestamp,metric,value,unit,eventId
+SNS-101-TMP,BLD-01,ROOM-101,2026-12-23T15:00:00Z,temperature,27.1,C,EVT-MAN-201
+SNS-UNKNOWN,BLD-01,ROOM-101,2026-12-23T15:00:00Z,temperature,27.5,C,EVT-MAN-202
+SNS-101-TMP,BLD-01,ROOM-101,2026-12-23T15:00:00Z,temperature,27.1,C,EVT-MAN-201
