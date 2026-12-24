@@ -1,4 +1,4 @@
-﻿import configparser
+import configparser
 import os
 import threading
 from datetime import datetime, timezone, timedelta

@@ -1,4 +1,4 @@
-﻿from datetime import datetime
+from datetime import datetime
 from fastapi import APIRouter, Request, HTTPException, Query
 
 router = APIRouter(prefix="/telemetry", tags=["Telemetry"])

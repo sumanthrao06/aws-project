@@ -1,4 +1,4 @@
-﻿from fastapi import APIRouter, Request, HTTPException
+from fastapi import APIRouter, Request, HTTPException
 
 router = APIRouter(prefix="/audit", tags=["Audit Logs"])
 

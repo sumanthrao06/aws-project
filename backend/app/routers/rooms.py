@@ -1,4 +1,5 @@
-﻿from fastapi import APIRouter, Request, HTTPException
+from __future__ import annotations
+from fastapi import APIRouter, Request, HTTPException
 
 router = APIRouter(prefix="/rooms", tags=["Rooms"])
 

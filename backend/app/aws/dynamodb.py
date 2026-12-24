@@ -1,4 +1,4 @@
-﻿import requests
+import requests
 from typing import Any
 from requests_aws4auth import AWS4Auth
 

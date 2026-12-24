@@ -1,4 +1,5 @@
-﻿import json
+from __future__ import annotations
+import json
 import xml.etree.ElementTree as ET
 from typing import Any
 

@@ -1,15 +1,16 @@
-﻿import json
+from __future__ import annotations
+import json
 import math
 import threading
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Union, Any
 
 
 class LocalJsonStore:
     """Persistent local JSON implementation of the campus storage interface."""
 
-    def __init__(self, file_path: str | Path = "backend/data/local_store.json"):
+    def __init__(self, file_path: Union[str, Path] = "backend/data/local_store.json"):
         self.file_path = Path(file_path)
         self.file_path.parent.mkdir(parents=True, exist_ok=True)
         self._lock = threading.RLock()

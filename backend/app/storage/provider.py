@@ -1,4 +1,4 @@
-﻿from backend.app.config import settings
+from backend.app.config import settings
 from backend.app.storage.local import LocalJsonStore
 from backend.app.storage.dynamodb import DynamoDBStore
 
